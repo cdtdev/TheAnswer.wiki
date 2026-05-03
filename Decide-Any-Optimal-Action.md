@@ -7,8 +7,10 @@ Optimal Actions Axioms:
 1. The ability to reach unanimous consent in a large group is directly correlated to how easy it is for each individual to give consent
 1. If consent is not unanimous anymore then a better decision can be made by understanding why consent has not been provided or withdrawn
 
-The secret to happiness:
+Optimal Agreement Axioms:
+1. An agreement is only as good as the ability of parties to consent freely to the terms of the agreement.
 1. An agreement between parties is a good one if all parties willingly consent to the explicit or implicit terms of the agreement.
+1. If all parties cannot willingly consent the agreement can be abandoned or terms mutated.
 1. An agreement can change is still remain good or improve if all parties willingly consent to the explicit or implicit terms of the agreement. 
 1. An agreement between parties is no longer good if any of the parties is coerced into consent.
 
