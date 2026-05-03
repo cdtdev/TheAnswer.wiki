@@ -8,7 +8,7 @@ Optimal Actions Axioms:
 1. If consent is not unanimous anymore then a better decision can be made by understanding why consent has not been provided or withdrawn
 
 The secret to happiness:
-1. An agreement between parties is a good one if both parties willingly consent.
+1. An agreement between parties is a good one if all parties willingly consent.
 1. An agreement between parties is no longer good if any of the parties is coerced into consent.
 
 
