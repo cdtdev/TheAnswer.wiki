@@ -9,6 +9,7 @@ Optimal Actions Axioms:
 
 The secret to happiness:
 1. An agreement between parties is a good one if all parties willingly consent to the explicit or implicit terms of the agreement.
+1. An agreement can change is still remain good or improve if all parties willingly consent to the explicit or implicit terms of the agreement. 
 1. An agreement between parties is no longer good if any of the parties is coerced into consent.
 
 
