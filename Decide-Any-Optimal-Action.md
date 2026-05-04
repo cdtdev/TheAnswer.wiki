@@ -11,16 +11,16 @@ Optimal Agreement Axioms:
 1. An agreement is only as good as the ability of parties to consent freely to the terms of the agreement.
 1. An agreement between parties is a good one if all parties willingly consent to the explicit or implicit terms of the agreement.
 1. If all parties cannot willingly consent the agreement can be abandoned or terms mutated.
-1. An agreement can change is still remain good or improve if all parties willingly consent to the explicit or implicit terms of the agreement. 
-1. An agreement between parties is no longer good if any of the parties is coerced into consent.
+1. An agreement can change and still remain good or even improve if all parties willingly consent to the explicit or implicit terms of the revised agreement. 
+1. An agreement between parties is no longer good if any of the parties is coerced to consent to the terms of the agreement.
 
 
 Trust Equation Axioms:
 1. Information was always, is always and will always exist in a discrete way
 1. For information to be observed it needs to be observed by an observer at a single moment. This observation has an impact on any past or future observations.
 1. For observed information to be verified as appropriately trustworthy to a group of observers, it needs to be verified as true, all observers need to observe all information and all other observers at a single timespan (verification duration).
-1. Information previously verified as trustworthy can only become less true if all the previous observers and any new observers is unable to view all the previous information OR all the other previous observers and new observers in a shorter or equal moment then the previously verification duration.
-1. This means in order to make the information less true or trustworthy - any new observers only needs to access the information without being observed by any of the observers involved in the verification process.
+1. Information previously verified as trustworthy can only become less trustworthy if all the previous observers and any new observers is unable to view all the previous information OR all the other previous observers and new observers in a shorter or equal moment then the previous verification duration.
+1. The information can be made less true or trustworthy if any new observers observer the information without being observed by any of the observers involved in the verification process.
 1. This means protecting information appropriately requires knowing what the appropriate trustworthy levels are and monitoring observations of the information.
 1. Information will only not be leaked if you can assure that any new observations are monitored
  
