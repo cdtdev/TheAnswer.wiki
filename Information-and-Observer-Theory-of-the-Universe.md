@@ -1,6 +1,7 @@
-The Universe only has 2 fundamental objects:
+The Universe only has 3 fundamental concepts:
 * Information
 * Observers
+* Action
 
 **Information**
 * All Information exists everywhere, anywhere all at once
@@ -12,4 +13,5 @@ The Universe only has 2 fundamental objects:
 * Information has a discreet lower bound
 
 **Observers**
+* An Observer exists when taking action
 * 
